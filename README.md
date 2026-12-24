@@ -48,7 +48,7 @@ On GL.iNet the router IP is `192.168.8.1`. During installation you are asked for
 2. **Local hostname** mapped to the router IP (default `pirate.box`)
 3. **Path** where files, forum and chat are stored (default `/mnt/sda1/piratebox` if a USB drive is present, otherwise `/srv/piratebox`)
 
-At the end a summary of the values you entered is shown. Then just connect to the SSID and open `http://<hostname>`.
+At the end a summary of the values you entered is shown. Then just connect to the SSID and the captive portal should be triggered.
 
 Non-interactive: prefix `PB_SSID="Pirate Net" PB_HOSTNAME=pirate.box PB_PATH=/mnt/sda1/piratebox` to `opkg install` or to `sh piratebox-offline/install.sh`.
 
