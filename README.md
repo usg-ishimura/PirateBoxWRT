@@ -87,3 +87,13 @@ build.sh, Makefile    standalone build / OpenWrt SDK
 <img width="1200" height="1600" alt="WhatsApp Image 2026-10-31 at 15 06 54" src="./20261101_104724.jpg" />
 
 <!--<img width="1200" height="1600" alt="WhatsApp Image 2026-10-31 at 15 06 54" src="https://github.com/user-attachments/assets/0a68521d-1016-4b52-a7b4-b4bf6df967b6" />-->
+
+## Bill of materials
+
+Solar Power Management Module (D) Accessory for 6V~24V Solar Panel: https://amzn.eu/d/03f6ytJU | ~23€
+GL.iNet GL-MT300N-V2 Mango Travel Wi-Fi mini router: https://amzn.eu/d/07KRFFI3 | ~31€
+Enjoysolar Mono 20W 12V Monocrystalline Solar Panel: https://amzn.eu/d/0fhp0rX2 | ~35€
+Amazon Basics USB-A 2.0 Male to Micro USB: https://amzn.eu/d/0aUsbZih | ~6€
+Waterproof Junction Box for Outdoors IP67: https://amzn.eu/d/02zbTvOM | 23€
+3x 3.7V Rechargeable 18650 batteries that you can buy in e-cig stores | ~30€
+Bipolar electric cable for outdoor 3mt | ~2€
