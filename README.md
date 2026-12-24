@@ -60,7 +60,7 @@ Non-interactive: prefix `PB_SSID="Pirate Net" PB_HOSTNAME=pirate.box PB_PATH=/mn
 | Remove | `opkg remove piratebox` (data stays in the chosen path) |
 | Delete a file | `rm <path>/files/<name>` |
 | Clear chat / forum | `rm <path>/chat.jsonl*` / `rm <path>/forum/*` |
-| LuCI panel | `http://192.168.1.1:8080` (port 80 belongs to PirateBox) |
+| LuCI panel | `http://192.168.1.1:8080` / `https://192.168.1.1:8443` (port 80 belongs to PirateBox) |
 
 ## Notes
 
